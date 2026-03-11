@@ -1,3 +1,6 @@
+/* =========================================
+   RESETEO BÁSICO Y ESTILOS GENERALES
+   ========================================= */
 * { 
     margin: 0; 
     padding: 0; 
@@ -8,11 +11,16 @@ body {
     background-color: #0f0f11; 
     color: #f0f0f0; 
     scroll-behavior: smooth;
-    padding-top: 80px; 
+    padding-top: 80px; /* Evita que el menú fijo tape el contenido */
 }
 
+/* Clases de colores personalizados */
 .text-neon { color: #00ffcc !important; }
 .bg-dark-custom { background-color: #1a1a1d !important; }
+
+/* =========================================
+   BARRA DE NAVEGACIÓN (NAVBAR)
+   ========================================= */
 .nav-link { 
     transition: color 0.3s; 
 }
@@ -20,6 +28,7 @@ body {
     color: #00ffcc !important; 
 }
 
+/* Botón transparente con borde neón */
 .btn-neon {
     border: 1px solid #00ffcc;
     color: #00ffcc;
@@ -33,6 +42,7 @@ body {
     box-shadow: 0 0 15px #00ffcc;
 }
 
+/* Barra de búsqueda */
 .search-bar {
     border-radius: 20px;
     padding: 5px 15px;
@@ -40,6 +50,9 @@ body {
     background-color: #fff;
 }
 
+/* =========================================
+   CARRUSEL MULTI-IMAGEN (INICIO)
+   ========================================= */
 .galeria-img {
     height: 250px; 
     object-fit: cover; 
@@ -56,6 +69,11 @@ body {
 .carousel-control-prev, .carousel-control-next {
     width: 5%;
 }
+
+/* =========================================
+   SECCIÓN DE LOGIN GAMER
+   ========================================= */
+/* Fondo general del login */
 .login-section {
     display: flex;
     align-items: center;
@@ -67,6 +85,7 @@ body {
     padding: 2rem 0;
 }
 
+/* Tarjeta del formulario */
 .card.login-card {
     background-color: rgba(26, 26, 29, 0.95); 
     border: 2px solid #00ffcc; 
@@ -74,6 +93,7 @@ body {
     color: #f0f0f0; 
 }
 
+/* Título de la tarjeta */
 .login-card .card-title {
     color: #00ffcc;
     text-transform: uppercase;
@@ -81,6 +101,7 @@ body {
     font-weight: bold;
 }
 
+/* --- CAMPOS DE ENTRADA (INPUTS) CON FIX PARA FLOATING LABELS --- */
 .login-card .form-control {
     background-color: #0f0f11; 
     border: 1px solid #333;
@@ -93,17 +114,21 @@ body {
     color: #fff;
 }
 
+/* Ocultar el placeholder para que no choque con la etiqueta */
 .login-card .form-floating > .form-control::placeholder {
     color: transparent;
 }
+/* Mostrar el placeholder solo cuando haces clic para escribir */
 .login-card .form-floating > .form-control:focus::placeholder {
     color: #555; 
 }
 
+/* Textos flotantes de los inputs */
 .login-card .form-floating > label {
     color: #aaa;
 }
 
+/* Quitar el parche blanco de Bootstrap y poner nuestro fondo oscuro */
 .login-card .form-floating > label::after {
     background-color: transparent !important;
 }
@@ -113,9 +138,10 @@ body {
 }
 .login-card .form-floating > .form-control:focus ~ label::after,
 .login-card .form-floating > .form-control:not(:placeholder-shown) ~ label::after {
-    background-color: #0f0f11 !important;
+    background-color: #0f0f11 !important; /* Camuflaje con el fondo del input */
 }
 
+/* --- CHECKBOX Y BOTONES --- */
 .login-card .form-check-input {
     background-color: #0f0f11;
     border-color: #333;
@@ -163,6 +189,17 @@ body {
 }
 .btn-facebook-dark:hover { 
     background-color: #2d4373; 
+    color: white; 
+}
+
+.btn-github-dark {
+    background-color: #24292e;
+    color: white;
+    border: none;
+    transition: background-color 0.3s;
+}
+.btn-github-dark:hover { 
+    background-color: #000000; 
     color: white; 
 }
 
