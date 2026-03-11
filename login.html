@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGamer | Iniciar Sesión</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom fixed-top" style="border-bottom: 2px solid #00ffcc;">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold text-uppercase text-neon" style="letter-spacing: 2px;" href="index.html">TechGamer</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto align-items-center gap-3">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html#quienes-somos">Quiénes Somos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html#contactos">Contactos</a></li>
+                </ul>
+                
+                <form class="d-flex mt-3 mt-lg-0" role="search">
+                    <input class="form-control search-bar" type="search" placeholder="🔍 Busca un producto..." aria-label="Search">
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="login-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-10 col-md-8 col-lg-5 mx-auto">
+                    <div class="card login-card border-0 rounded-3 my-5">
+                        <div class="card-body p-4 p-sm-5">
+                            <h5 class="card-title text-center mb-5 fs-4">Sign In</h5>
+                            <form>
+                                <div class="form-floating mb-3">
+                                    <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                                    <label for="floatingInput">Email address</label>
+                                </div>
+                                <div class="form-floating mb-3">
+                                    <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                                    <label for="floatingPassword">Password</label>
+                                </div>
+
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" value="" id="rememberPasswordCheck">
+                                    <label class="form-check-label" for="rememberPasswordCheck">
+                                        Remember password
+                                    </label>
+                                </div>
+                                
+                                <div class="d-grid">
+                                    <button class="btn btn-neon-fill btn-lg text-uppercase fw-bold py-2" type="submit">
+                                        Sign In
+                                    </button>
+                                </div>
+                                
+                                <hr class="my-4">
+                                
+                                <div class="d-grid mb-3">
+                                    <button class="btn btn-google-dark text-uppercase fw-bold py-2" type="button">
+                                        <i class="fab fa-google me-2"></i> Sign in with Google
+                                    </button>
+                                </div>
+                                <div class="d-grid">
+                                    <button class="btn btn-facebook-dark text-uppercase fw-bold py-2" type="button">
+                                        <i class="fab fa-facebook-f me-2"></i> Sign in with Facebook
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

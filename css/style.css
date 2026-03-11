@@ -1,0 +1,171 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+body { 
+    background-color: #0f0f11; 
+    color: #f0f0f0; 
+    scroll-behavior: smooth;
+    padding-top: 80px; 
+}
+
+.text-neon { color: #00ffcc !important; }
+.bg-dark-custom { background-color: #1a1a1d !important; }
+.nav-link { 
+    transition: color 0.3s; 
+}
+.nav-link:hover { 
+    color: #00ffcc !important; 
+}
+
+.btn-neon {
+    border: 1px solid #00ffcc;
+    color: #00ffcc;
+    background-color: transparent;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+.btn-neon:hover {
+    background-color: #00ffcc;
+    color: #0f0f11;
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+.search-bar {
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: 1px solid #333;
+    background-color: #fff;
+}
+
+.galeria-img {
+    height: 250px; 
+    object-fit: cover; 
+    border-radius: 10px;
+    border: 2px solid #1a1a1d;
+    transition: transform 0.3s, border-color 0.3s;
+}
+.galeria-img:hover {
+    transform: scale(1.05);
+    border-color: #00ffcc; 
+    z-index: 10;
+    position: relative;
+}
+.carousel-control-prev, .carousel-control-next {
+    width: 5%;
+}
+.login-section {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 80px); /* Altura total menos la barra de navegación */
+    background: linear-gradient(rgba(15, 15, 17, 0.85), rgba(15, 15, 17, 0.95)), url('../img/login-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2rem 0;
+}
+
+.card.login-card {
+    background-color: rgba(26, 26, 29, 0.95); 
+    border: 2px solid #00ffcc; 
+    box-shadow: 0 0 25px rgba(0, 255, 204, 0.2); 
+    color: #f0f0f0; 
+}
+
+.login-card .card-title {
+    color: #00ffcc;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.login-card .form-control {
+    background-color: #0f0f11; 
+    border: 1px solid #333;
+    color: #fff; 
+}
+.login-card .form-control:focus {
+    background-color: #0f0f11;
+    border-color: #00ffcc; 
+    box-shadow: 0 0 10px rgba(0, 255, 204, 0.4); 
+    color: #fff;
+}
+
+.login-card .form-floating > .form-control::placeholder {
+    color: transparent;
+}
+.login-card .form-floating > .form-control:focus::placeholder {
+    color: #555; 
+}
+
+.login-card .form-floating > label {
+    color: #aaa;
+}
+
+.login-card .form-floating > label::after {
+    background-color: transparent !important;
+}
+.login-card .form-floating > .form-control:focus ~ label,
+.login-card .form-floating > .form-control:not(:placeholder-shown) ~ label {
+    color: #00ffcc; 
+}
+.login-card .form-floating > .form-control:focus ~ label::after,
+.login-card .form-floating > .form-control:not(:placeholder-shown) ~ label::after {
+    background-color: #0f0f11 !important;
+}
+
+.login-card .form-check-input {
+    background-color: #0f0f11;
+    border-color: #333;
+    cursor: pointer;
+}
+.login-card .form-check-input:checked {
+    background-color: #00ffcc;
+    border-color: #00ffcc;
+}
+.login-card .form-check-label {
+    color: #ccc;
+    cursor: pointer;
+}
+
+.btn-neon-fill {
+    background-color: #00ffcc;
+    color: #0f0f11;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+.btn-neon-fill:hover {
+    background-color: #fff;
+    color: #0f0f11;
+    box-shadow: 0 0 20px #00ffcc;
+}
+
+.btn-google-dark {
+    background-color: #ea4335;
+    color: white;
+    border: none;
+    transition: background-color 0.3s;
+}
+.btn-google-dark:hover { 
+    background-color: #d63024; 
+    color: white; 
+}
+
+.btn-facebook-dark {
+    background-color: #3b5998;
+    color: white;
+    border: none;
+    transition: background-color 0.3s;
+}
+.btn-facebook-dark:hover { 
+    background-color: #2d4373; 
+    color: white; 
+}
+
+.login-card hr {
+    border-color: #444;
+}
